@@ -1,3 +1,11 @@
+---
+name: awesome-copilot-repository
+description: 'Community-driven collection of custom agents, instructions, skills, hooks, and plugins for GitHub Copilot'
+version: '1.0.0'
+---
+
+# Awesome Copilot - Code Review Guidelines
+
 The following instructions are only to be applied when performing a code review.
 
 ## README updates
